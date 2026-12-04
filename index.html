@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>App Ecoresort La Porcada | Plataforma Privada</title>
+  <title>Ecoresort La Porcada — La Perla del Pacífico | Plataforma Privada</title>
   <style>
     :root {
       --bg-ivory: #f6f3ec;
@@ -100,9 +100,30 @@
       margin-bottom: 10px;
     }
 
+    .gate-logos-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .gate-logo-divider {
+      width: 1px;
+      height: 46px;
+      background: var(--border-hairline);
+    }
+
     .gate-logo-img {
-      max-height: 68px;
-      max-width: 230px;
+      max-height: 64px;
+      max-width: 180px;
+      object-fit: contain;
+    }
+
+    .gate-ecoresort-img {
+      height: 92px;
+      width: auto;
+      max-width: 220px;
       object-fit: contain;
     }
 
@@ -464,8 +485,8 @@
     }
 
     .ecoresort-badge {
-      max-height: 68px;
-      max-width: 210px;
+      max-height: 108px;
+      max-width: 240px;
       object-fit: contain;
     }
 
@@ -1139,6 +1160,7 @@
     }
 
     @media (max-width: 640px) {
+      .gate-logo-divider { display: none; }
       #bot-pip { width: 170px; left: 12px; bottom: 12px; }
       #atmos-video { filter: blur(3px) saturate(0.92); }
       .chat-panel { bottom: 88px; }
@@ -1154,10 +1176,10 @@
     <div class="atmos-veil"></div>
   </div>
 
-  <aside id="bot-pip" class="hidden" role="complementary" aria-label="Anfitrión virtual La Porcada">
+  <aside id="bot-pip" class="hidden" role="complementary" aria-label="Mateo · Anfitrión virtual La Porcada">
     <div class="pip-head">
       <span class="pip-dot" aria-hidden="true"></span>
-      <span class="pip-title" id="pip-title">Anfitrión · La Porcada</span>
+      <span class="pip-title" id="pip-title">Mateo · Anfitrión de La Porcada</span>
       <button type="button" class="pip-min-btn" id="pip-min-btn" aria-label="Minimizar anfitrión">–</button>
     </div>
     <div class="pip-frame">
@@ -1181,9 +1203,9 @@
   <!-- ===== CHAT CONCIERGE ===== -->
   <div id="chat-panel" class="chat-panel hidden" role="dialog" aria-label="Chat con el asistente">
     <div class="chat-head">
-      <img id="chat-head-avatar" class="chat-head-avatar" src="images/bot_avatar.png" alt="" />
+      <img id="chat-head-avatar" class="chat-head-avatar" src="images/bot_avatar.png" alt="Mateo" />
       <div class="chat-head-info">
-        <div class="chat-head-name" id="chat-head-name">Concierge · La Porcada</div>
+        <div class="chat-head-name" id="chat-head-name">Mateo · Concierge La Porcada</div>
         <div class="chat-head-status" id="chat-head-status">Equipo activo · respondemos en menos de 24 h</div>
       </div>
       <div class="chat-head-actions">
@@ -1212,8 +1234,12 @@
 
     <div class="gate-box">
       <div class="gate-logo-wrap">
-        <img src="images/logo.png" alt="Promotor · La Porcada" class="gate-logo-img" data-fallback-id="gate-logo-text" />
-        <div id="gate-logo-text" class="gate-logo-fallback">Takyma Investment Pioneer · La Porcada</div>
+        <div class="gate-logos-row">
+          <img src="images/logo.png" alt="Promotor · Takyma Investment Pioneer" class="gate-logo-img" data-fallback-id="gate-logo-text" />
+          <span class="gate-logo-divider" aria-hidden="true"></span>
+          <img src="images/ecoresort_perla.png" alt="Ecoresort La Porcada — La Perla del Pacífico" class="gate-ecoresort-img" />
+        </div>
+        <div id="gate-logo-text" class="gate-logo-fallback">Promotor · Takyma Investment Pioneer</div>
       </div>
 
       <div class="lang-switch" role="group" aria-label="Selector de idioma">
@@ -1222,7 +1248,7 @@
         <button type="button" class="lang-btn" data-lang="ru">RU</button>
       </div>
 
-      <h1 class="gate-title" id="gate-title">El Mar a Lago del Siglo XXI</h1>
+      <h1 class="gate-title" id="gate-title">Ecoresort La Porcada — La Perla del Pacífico</h1>
       <p class="gate-subtitle" id="gate-subtitle">Chiriquí, Panamá · Invitación Privada</p>
 
       <div class="avatar-stage" id="avatar-stage">
@@ -1239,14 +1265,14 @@
           <img
             id="avatar-portrait"
             src="images/bot_avatar.png"
-            alt="Anfitrión App Ecoresort La Porcada"
+            alt="Mateo · Anfitrión App Ecoresort La Porcada"
             class="avatar-fallback-img hidden"
           />
-          <div class="avatar-frame-caption" id="avatar-role">Anfitrión · La Porcada</div>
+          <div class="avatar-frame-caption" id="avatar-role">Mateo · Anfitrión de La Porcada</div>
         </div>
 
         <div class="avatar-greeting" id="avatar-greeting">
-          Bienvenido a la App Ecoresort La Porcada. Es un honor recibirle y compartir con usted esta primera aproximación al proyecto.
+          Bienvenido a la App Ecoresort La Porcada. Soy Mateo y es un honor recibirle para compartir con usted esta primera aproximación al proyecto.
         </div>
         <div class="avatar-subnote" id="avatar-subnote">
           Abrimos estas puertas con cordialidad a todos nuestros invitados; la incorporación final queda sujeta a disponibilidad y a un proceso selectivo.
@@ -1286,10 +1312,10 @@
     <header class="topbar">
       <div class="topbar-inner">
         <div class="brand-block">
-          <img src="images/logo.png" alt="Promotor" class="brand-mini-logo" />
+          <img src="images/logo.png" alt="Promotor · Takyma Investment Pioneer" class="brand-mini-logo" />
           <div>
-            <div class="brand-kicker" id="brand-kicker">Chiriquí, Panamá · Takyma Investment Pioneer</div>
-            <div class="brand-name" id="brand-name">App Ecoresort La Porcada — La Perla del Pacifico</div>
+            <div class="brand-kicker" id="brand-kicker">Chiriquí, Panamá · Promotor: Takyma Investment Pioneer</div>
+            <div class="brand-name" id="brand-name">Ecoresort La Porcada — La Perla del Pacífico</div>
           </div>
         </div>
 
@@ -1321,13 +1347,13 @@
               <div class="section-eyebrow" id="vision-eyebrow">347 Hectáreas · Chiriquí, Panamá</div>
               <h2 class="section-title" id="vision-title">Visión &amp; Destino</h2>
             </div>
-            <img src="images/ecoresort.png" alt="Logo del Ecoresort" class="ecoresort-badge" />
+            <img src="images/ecoresort_perla.png" alt="Ecoresort La Porcada — La Perla del Pacífico" class="ecoresort-badge" />
           </div>
 
           <p class="lead-text" id="vision-lead">
             Un enclave privado concebido bajo estética inspirada en la arquitectura Denniston, con autosuficiencia
-            energética e hídrica, producción agrícola propia, aduana privada, pista para jets privados bajo modelo chárter,
-            dos marinas y licencia de casino.
+            energética e hídrica, producción agrícola propia, aduana privada, pista para jets privados bajo modelo chárter
+            y dos marinas.
           </p>
 
           <div class="profile-grid">
@@ -1345,7 +1371,7 @@
             </div>
             <div class="mini-card">
               <h3 id="v-card4-t">Hospitalidad &amp; Ocio</h3>
-              <p id="v-card4-p">Amenidades exclusivas de alto nivel complementadas con licencia de casino.</p>
+              <p id="v-card4-p">Amenidades exclusivas de alto nivel, club privado, gastronomía de autor y bienestar integral.</p>
             </div>
           </div>
 
@@ -1373,7 +1399,7 @@
             <button type="button" class="chip-btn" data-zone="marinas" id="chip-marinas">Dos Marinas</button>
             <button type="button" class="chip-btn" data-zone="airstrip" id="chip-airstrip">Pista Jets (Chárter) &amp; Aduana</button>
             <button type="button" class="chip-btn" data-zone="autonomy" id="chip-autonomy">Energía, Agua &amp; Producción</button>
-            <button type="button" class="chip-btn" data-zone="casino" id="chip-casino">Club &amp; Licencia de Casino</button>
+            <button type="button" class="chip-btn" data-zone="club" id="chip-club">Club Privado &amp; Hospitalidad</button>
           </div>
 
           <div class="info-callout" id="masterplan-detail"></div>
@@ -1669,10 +1695,10 @@
       var i18n = {
         es: {
           profilePrefix: "Perfil: ",
-          gateTitle: "La Perla del Pacifico",
+          gateTitle: "Ecoresort La Porcada — La Perla del Pacífico",
           gateSubtitle: "Chiriquí, Panamá · Invitación Privada",
-          avatarRole: "Anfitrión · La Porcada",
-          avatarGreeting: "Bienvenido a la App Ecoresort La Porcada. Es un honor recibirle y compartir con usted esta primera aproximación al proyecto.",
+          avatarRole: "Mateo · Anfitrión de La Porcada",
+          avatarGreeting: "Bienvenido a la App Ecoresort La Porcada. Soy Mateo y es un honor recibirle para compartir con usted esta primera aproximación al proyecto.",
           avatarSubnote: "Abrimos estas puertas con cordialidad a todos nuestros invitados; la incorporación final queda sujeta a disponibilidad y a un proceso selectivo.",
           videoPlay: "Reproducir vídeo",
           videoPause: "Pausar vídeo",
@@ -1686,8 +1712,8 @@
           profileLabel: "Perfil de consulta",
           gateSubmit: "Entrar a la App Ecoresort La Porcada",
           lockBtn: "Portada",
-          brandKicker: "Chiriquí, Panamá · Takyma Investment Pioneer",
-          brandName: "App Ecoresort La Porcada — La Perla del Pacifico",
+          brandKicker: "Chiriquí, Panamá · Promotor: Takyma Investment Pioneer",
+          brandName: "Ecoresort La Porcada — La Perla del Pacífico",
           tabVision: "Visión & Destino",
           tabMemberships: "Membresías",
           tabSimulator: "Simulador",
@@ -1695,7 +1721,7 @@
           tabDesk: "Private Desk",
           visionEyebrow: "347 Hectáreas · Chiriquí, Panamá",
           visionTitle: "Visión & Destino",
-          visionLead: "Un enclave privado concebido bajo estética inspirada en la arquitectura Denniston, con autosuficiencia energética e hídrica, producción agrícola propia, aduana privada, pista para jets privados bajo modelo chárter, dos marinas y licencia de casino.",
+          visionLead: "Un enclave privado concebido bajo estética inspirada en la arquitectura Denniston, con autosuficiencia energética e hídrica, producción agrícola propia, aduana privada, pista para jets privados bajo modelo chárter y dos marinas.",
           vCard1T: "Arquitectura & Entorno",
           vCard1P: "347 hectáreas en Chiriquí con lenguaje escenográfico y paisajístico inspirado en Denniston.",
           vCard2T: "Autosuficiencia Integral",
@@ -1703,7 +1729,7 @@
           vCard3T: "Conectividad Privada",
           vCard3P: "Aduana privada, pista para jets privados bajo esquema chárter y dos marinas náuticas.",
           vCard4T: "Hospitalidad & Ocio",
-          vCard4P: "Amenidades exclusivas de alto nivel complementadas con licencia de casino.",
+          vCard4P: "Amenidades exclusivas de alto nivel, club privado, gastronomía de autor y bienestar integral.",
           vWell1T: "Bienestar & Vida de Playa",
           vWell1P: "Descanso privado en hamaca junto al mar en un entorno natural sereno en Chiriquí.",
           vWell2T: "Spa & Tratamientos Privados",
@@ -1716,13 +1742,13 @@
           chipMarinas: "Dos Marinas",
           chipAirstrip: "Pista Jets (Chárter) & Aduana",
           chipAutonomy: "Energía, Agua & Producción",
-          chipCasino: "Club & Licencia de Casino",
+          chipClub: "Club Privado & Hospitalidad",
           zones: {
             villas: "<strong>50 Villas Legacy:</strong> residencias emblemáticas estructuradas mediante fideicomiso para preservación patrimonial y uso familiar de largo plazo.",
             marinas: "<strong>Dos Marinas:</strong> infraestructura náutica dual diseñada para embarcaciones privadas, logística costera y acceso directo al entorno marino.",
             airstrip: "<strong>Pista Jets (Chárter) &amp; Aduana:</strong> conectividad aérea privada bajo modelo chárter respaldada por servicios de aduana privada.",
             autonomy: "<strong>Energía, Agua &amp; Producción:</strong> autonomía energética e hídrica integrada con producción propia dentro de las 347 hectáreas en Chiriquí.",
-            casino: "<strong>Club &amp; Licencia de Casino:</strong> espacios sociales y de hospitalidad complementados con licencia de casino."
+            club: "<strong>Club Privado &amp; Hospitalidad:</strong> espacios sociales, gastronomía de autor y servicios exclusivos para residentes y miembros."
           },
           memEyebrow: "Estructura de Acceso",
           memTitle: "Membresías y Villas Legacy",
@@ -1759,7 +1785,7 @@
           lCard2List: "<li><strong>Ley 32 de 1927 (Sociedades Anónimas):</strong> base jurídica para sociedades tenedoras, vehículos de proyecto y separación de responsabilidades operativas.</li><li><strong>Ley 25 de 1995 (Fundaciones de Interés Privado):</strong> herramienta complementaria para <em>family offices</em> y planificación patrimonial multigeneracional.</li><li><strong>Seguridad jurídica contractual:</strong> previsibilidad en contratos privados, títulos y estructuras fiduciarias bajo jurisdicción panameña.</li>",
           lCard3T: "Régimen Operativo, Aduanero y de Licencias",
           lCard3P: "La operación en Chiriquí se articula bajo la normativa administrativa, sectorial y de inversión vigente en Panamá:",
-          lCard3List: "<li><strong>Desarrollo, entorno y turismo:</strong> coordinación de permisos de uso de suelo, aprobaciones ambientales y normativas aplicables a desarrollos costeros y turísticos en Panamá.</li><li><strong>Aduana privada y pista chárter:</strong> sujeción a los procedimientos aeronáuticos, migratorios y aduaneros de la República de Panamá para operaciones privadas/chárter.</li><li><strong>Licencia de casino y hospitalidad:</strong> operación sujeta a la regulación y supervisión de juegos de suerte y azar y licencias comerciales vigentes en Panamá.</li>",
+          lCard3List: "<li><strong>Desarrollo, entorno y turismo:</strong> coordinación de permisos de uso de suelo, aprobaciones ambientales y normativas aplicables a desarrollos costeros y turísticos en Panamá.</li><li><strong>Aduana privada y pista chárter:</strong> sujeción a los procedimientos aeronáuticos, migratorios y aduaneros de la República de Panamá para operaciones privadas/chárter.</li><li><strong>Hospitalidad y licencias comerciales:</strong> operación sujeta a las licencias turísticas, sanitarias y comerciales vigentes en la República de Panamá.</li>",
           lCard4T: "Debida Diligencia y Alcance Informativo",
           lCard4P: "Esta sección resume el marco legal de referencia de la plataforma y debe leerse junto con la documentación formal del proyecto:",
           lCard4List: "<li><strong>Revisión documental:</strong> los términos definitivos de cada fideicomiso, membresía o bono se rigen por su respectivo contrato y documentación legal.</li><li><strong>Cumplimiento (KYC / AML):</strong> toda vinculación de inversores o miembros está sujeta a los procedimientos de debida diligencia y prevención de blanqueo de capitales aplicables.</li><li><strong>Asesoría especializada:</strong> se recomienda la revisión con asesores legales y fiscales independientes en Panamá y en la jurisdicción del inversor.</li>",
@@ -1778,10 +1804,10 @@
         },
         en: {
           profilePrefix: "Profile: ",
-          gateTitle: "The Pearl of the Pacific",
+          gateTitle: "Ecoresort La Porcada — The Pearl of the Pacific",
           gateSubtitle: "Chiriquí, Panama · Private Invitation",
-          avatarRole: "Host · La Porcada",
-          avatarGreeting: "Welcome to the La Porcada Ecoresort App. It is an honor to receive you and share this initial introduction to the project.",
+          avatarRole: "Mateo · Host of La Porcada",
+          avatarGreeting: "Welcome to the La Porcada Ecoresort App. I am Mateo, and it is an honor to receive you and share this initial introduction to the project.",
           avatarSubnote: "We gladly extend an initial welcome to all invited guests; final participation remains subject to availability and a selective process.",
           videoPlay: "Play video",
           videoPause: "Pause video",
@@ -1795,8 +1821,8 @@
           profileLabel: "Viewing profile",
           gateSubmit: "Enter La Porcada Ecoresort App",
           lockBtn: "Welcome",
-          brandKicker: "Chiriquí, Panama · Takyma Investment Pioneer",
-          brandName: "La Porcada Ecoresort App — The Pearl of the Pacific",
+          brandKicker: "Chiriquí, Panama · Developer: Takyma Investment Pioneer",
+          brandName: "Ecoresort La Porcada — The Pearl of the Pacific",
           tabVision: "Vision & Destination",
           tabMemberships: "Memberships",
           tabSimulator: "Simulator",
@@ -1804,7 +1830,7 @@
           tabDesk: "Private Desk",
           visionEyebrow: "347 Hectares · Chiriquí, Panama",
           visionTitle: "Vision & Destination",
-          visionLead: "A private enclave conceived with aesthetics inspired by Denniston architecture, featuring energy and water self-sufficiency, its own agricultural production, private customs, a charter-based private jet runway, two marinas and a casino license.",
+          visionLead: "A private enclave conceived with aesthetics inspired by Denniston architecture, featuring energy and water self-sufficiency, its own agricultural production, private customs, a charter-based private jet runway and two marinas.",
           vCard1T: "Architecture & Environment",
           vCard1P: "347 hectares in Chiriquí with a scenic and landscape language inspired by Denniston.",
           vCard2T: "Integral Self-Sufficiency",
@@ -1812,7 +1838,7 @@
           vCard3T: "Private Connectivity",
           vCard3P: "Private customs, charter-based private jet runway and two nautical marinas.",
           vCard4T: "Hospitality & Leisure",
-          vCard4P: "Exclusive high-end amenities complemented by a casino license.",
+          vCard4P: "Exclusive high-end amenities, private club, signature gastronomy and holistic wellness.",
           vWell1T: "Wellness & Beach Life",
           vWell1P: "Private rest in a hammock by the sea in a serene natural setting in Chiriquí.",
           vWell2T: "Spa & Private Treatments",
@@ -1825,13 +1851,13 @@
           chipMarinas: "Two Marinas",
           chipAirstrip: "Jet Runway (Charter) & Customs",
           chipAutonomy: "Energy, Water & Production",
-          chipCasino: "Club & Casino License",
+          chipClub: "Private Club & Hospitality",
           zones: {
             villas: "<strong>50 Legacy Villas:</strong> flagship residences structured through a trust for wealth preservation and long-term family use.",
             marinas: "<strong>Two Marinas:</strong> dual nautical infrastructure designed for private vessels, coastal logistics and direct access to the marine environment.",
             airstrip: "<strong>Jet Runway (Charter) &amp; Customs:</strong> private air connectivity under a charter model backed by private customs services.",
             autonomy: "<strong>Energy, Water &amp; Production:</strong> integrated energy and water autonomy with in-house production across the 347 hectares in Chiriquí.",
-            casino: "<strong>Club &amp; Casino License:</strong> social and hospitality spaces complemented by a casino license."
+            club: "<strong>Private Club &amp; Hospitality:</strong> social spaces, signature dining and exclusive services for residents and members."
           },
           memEyebrow: "Access Structure",
           memTitle: "Memberships and Legacy Villas",
@@ -1868,7 +1894,7 @@
           lCard2List: "<li><strong>Law 32 of 1927 (Corporations):</strong> legal basis for holding companies, project vehicles and separation of operational responsibilities.</li><li><strong>Law 25 of 1995 (Private Interest Foundations):</strong> a complementary tool for <em>family offices</em> and multigenerational wealth planning.</li><li><strong>Contractual legal certainty:</strong> predictability in private contracts, titles and fiduciary structures under Panamanian jurisdiction.</li>",
           lCard3T: "Operating, Customs and Licensing Regime",
           lCard3P: "Operations in Chiriquí are articulated under the administrative, sectoral and investment regulations in force in Panama:",
-          lCard3List: "<li><strong>Development, environment and tourism:</strong> coordination of land-use permits, environmental approvals and regulations applicable to coastal and tourism developments in Panama.</li><li><strong>Private customs and charter runway:</strong> subject to aeronautical, migration and customs procedures of the Republic of Panama for private/charter operations.</li><li><strong>Casino license and hospitality:</strong> operations subject to gambling regulation and supervision and current commercial licenses in Panama.</li>",
+          lCard3List: "<li><strong>Development, environment and tourism:</strong> coordination of land-use permits, environmental approvals and regulations applicable to coastal and tourism developments in Panama.</li><li><strong>Private customs and charter runway:</strong> subject to aeronautical, migration and customs procedures of the Republic of Panama for private/charter operations.</li><li><strong>Hospitality and commercial licenses:</strong> operations subject to current tourism, health and commercial licenses in the Republic of Panama.</li>",
           lCard4T: "Due Diligence and Informational Scope",
           lCard4P: "This section summarizes the platform's reference legal framework and should be read together with the project's formal documentation:",
           lCard4List: "<li><strong>Document review:</strong> the definitive terms of each trust, membership or bond are governed by their respective contracts and legal documentation.</li><li><strong>Compliance (KYC / AML):</strong> any onboarding of investors or members is subject to applicable due diligence and anti-money-laundering procedures.</li><li><strong>Specialized advice:</strong> review by independent legal and tax advisors in Panama and in the investor's jurisdiction is recommended.</li>",
@@ -1887,10 +1913,10 @@
         },
         ru: {
           profilePrefix: "Профиль: ",
-          gateTitle: "Жемчужина Тихого океана",
+          gateTitle: "Ecoresort La Porcada — Жемчужина Тихого океана",
           gateSubtitle: "Чирики, Панама · Частное приглашение",
-          avatarRole: "Ведущий · La Porcada",
-          avatarGreeting: "Добро пожаловать в приложение эко-курорта La Porcada. Для нас честь принять вас и представить первое знакомство с проектом.",
+          avatarRole: "Матео · Ведущий La Porcada",
+          avatarGreeting: "Добро пожаловать в приложение эко-курорта La Porcada. Меня зовут Матео, и для меня честь представить вам первое знакомство с проектом.",
           avatarSubnote: "Мы радушно открываем двери всем нашим гостям; окончательное присоединение зависит от наличия мест и избирательного процесса.",
           videoPlay: "Воспроизвести видео",
           videoPause: "Пауза",
@@ -1904,8 +1930,8 @@
           profileLabel: "Профиль просмотра",
           gateSubmit: "Войти в приложение эко-курорта La Porcada",
           lockBtn: "Обложка",
-          brandKicker: "Чирики, Панама · Takyma Investment Pioneer",
-          brandName: "Приложение эко-курорта La Porcada — Жемчужина Тихого океана",
+          brandKicker: "Чирики, Панама · Девелопер: Takyma Investment Pioneer",
+          brandName: "Ecoresort La Porcada — Жемчужина Тихого океана",
           tabVision: "Видение и направление",
           tabMemberships: "Членство",
           tabSimulator: "Симулятор",
@@ -1913,7 +1939,7 @@
           tabDesk: "Private Desk",
           visionEyebrow: "347 гектаров · Чирики, Панама",
           visionTitle: "Видение и направление",
-          visionLead: "Частный анклав в эстетике архитектуры Деннистона: полная энергетическая и водная автономия, собственное сельскохозяйственное производство, частная таможня, чартерная полоса для частных джетов, две марины и лицензия казино.",
+          visionLead: "Частный анклав в эстетике архитектуры Деннистона: полная энергетическая и водная автономия, собственное сельскохозяйственное производство, частная таможня, чартерная полоса для частных джетов и две марины.",
           vCard1T: "Архитектура и окружение",
           vCard1P: "347 гектаров в Чирики со сценографическим и ландшафтным языком в духе Деннистона.",
           vCard2T: "Полная автономия",
@@ -1921,7 +1947,7 @@
           vCard3T: "Частная связанность",
           vCard3P: "Частная таможня, чартерная полоса для джетов и две марины.",
           vCard4T: "Гостеприимство и досуг",
-          vCard4P: "Эксклюзивные удобства высшего уровня в сочетании с лицензией казино.",
+          vCard4P: "Эксклюзивные удобства высшего уровня, частный клуб, авторская гастрономия и оздоровление.",
           vWell1T: "Благополучие и жизнь у пляжа",
           vWell1P: "Частный отдых в гамаке у моря в безмятежной природной обстановке Чирики.",
           vWell2T: "Спа и частные процедуры",
@@ -1934,13 +1960,13 @@
           chipMarinas: "Две марины",
           chipAirstrip: "Полоса для джетов (чартер) и таможня",
           chipAutonomy: "Энергия, вода и производство",
-          chipCasino: "Клуб и лицензия казино",
+          chipClub: "Частный клуб и гостеприимство",
           zones: {
             villas: "<strong>50 вилл Legacy:</strong> знаковые резиденции, оформленные через траст для сохранения капитала и долгосрочного семейного использования.",
             marinas: "<strong>Две марины:</strong> парусная инфраструктура для частных судов, прибрежной логистики и прямого доступа к морской среде.",
             airstrip: "<strong>Взлётная полоса для джетов (чартер) и таможня:</strong> частное воздушное сообщение по чартерной модели при поддержке услуг частной таможни.",
             autonomy: "<strong>Энергия, вода и производство:</strong> энергетическая и водная автономия с собственным производством на 347 гектарах в Чирики.",
-            casino: "<strong>Клуб и лицензия казино:</strong> социальные и гостиничные пространства в сочетании с лицензией на казино."
+            club: "<strong>Частный клуб и гостеприимство:</strong> клубные пространства, авторская кухня и эксклюзивный сервис для резидентов и членов."
           },
           memEyebrow: "Структура доступа",
           memTitle: "Членство и виллы Legacy",
@@ -1977,7 +2003,7 @@
           lCard2List: "<li><strong>Закон 32 от 1927 года (акционерные общества):</strong> правовая основа для холдинговых обществ, проектных компаний и разделения операционной ответственности.</li><li><strong>Закон 25 от 1995 года (частные фонды интересов):</strong> дополнительный инструмент для семейных офисов и многопоколенческого имущественного планирования.</li><li><strong>Договорная правовая определённость:</strong> предсказуемость частных контрактов, титулов и доверительных структур в юрисдикции Панамы.</li>",
           lCard3T: "Операционный, таможенный и лицензионный режим",
           lCard3P: "Работа в Чирики осуществляется в рамках действующих в Панаме административных, отраслевых и инвестиционных норм:",
-          lCard3List: "<li><strong>Строительство, среда и туризм:</strong> координация разрешений на землепользование, экологических согласований и норм для прибрежных и туристических проектов Панамы.</li><li><strong>Частная таможня и чартерная полоса:</strong> подчинение авиационным, миграционным и таможенным процедурам Республики Панама для частных/чартерных операций.</li><li><strong>Лицензия казино и гостеприимство:</strong> деятельность регулируется законодательством Панамы об азартных играх и действующими коммерческими лицензиями.</li>",
+          lCard3List: "<li><strong>Строительство, среда и туризм:</strong> координация разрешений на землепользование, экологических согласований и норм для прибрежных и туристических проектов Панамы.</li><li><strong>Частная таможня и чартерная полоса:</strong> подчинение авиационным, миграционным и таможенным процедурам Республики Панама для частных/чартерных операций.</li><li><strong>Гостеприимство и коммерческие лицензии:</strong> деятельность осуществляется в соответствии с действующими туристическими, санитарными и коммерческими лицензиями Республики Панама.</li>",
           lCard4T: "Проверка добросовестности и объём информации",
           lCard4P: "Этот раздел резюмирует справочные правовые основы платформы и должен читаться вместе с официальной документацией проекта:",
           lCard4List: "<li><strong>Документальная проверка:</strong> окончательные условия каждого траста, членства или бонуса определяются соответствующим договором и юридической документацией.</li><li><strong>Комплаенс (KYC / AML):</strong> любое присоединение инвесторов или членов проходит процедуры должной проверки и противодействия отмыванию капитала.</li><li><strong>Профессиональная консультация:</strong> рекомендуется проверка независимыми юридическими и налоговыми консультантами в Панаме и в юрисдикции инвестора.</li>",
@@ -2203,7 +2229,7 @@
         setText("chip-marinas", d.chipMarinas);
         setText("chip-airstrip", d.chipAirstrip);
         setText("chip-autonomy", d.chipAutonomy);
-        setText("chip-casino", d.chipCasino);
+        setText("chip-club", d.chipClub);
         setText("mem-eyebrow", d.memEyebrow);
         setText("mem-title", d.memTitle);
         setText("mem-lead", d.memLead);
@@ -2368,15 +2394,15 @@
       if (!bgVideo || !atmosVideo || !pip || !atmos) return;
 
       var ui = {
-        es: { title: "Anfitrión · La Porcada", play: "Reproducir", pause: "Pausar",
+        es: { title: "Mateo · Anfitrión de La Porcada", play: "Reproducir", pause: "Pausar",
               mute: "Silenciar", unmute: "Activar sonido",
               live: "Acompañándole en segundo plano", paused: "Vídeo en pausa",
               missing: "Vídeo no disponible", caption: "Segundo plano · en directo" },
-        en: { title: "Host · La Porcada", play: "Play", pause: "Pause",
+        en: { title: "Mateo · Host of La Porcada", play: "Play", pause: "Pause",
               mute: "Mute", unmute: "Unmute",
               live: "Accompanying you in the background", paused: "Video paused",
               missing: "Video not available", caption: "Background · live" },
-        ru: { title: "Ведущий · La Porcada", play: "Воспроизвести", pause: "Пауза",
+        ru: { title: "Матео · Ведущий La Porcada", play: "Воспроизвести", pause: "Пауза",
               mute: "Без звука", unmute: "Включить звук",
               live: "Сопровождает вас на заднем плане", paused: "Видео на паузе",
               missing: "Видео недоступно", caption: "Второй план · в эфире" }
@@ -2523,7 +2549,7 @@
       "use strict";
 
       /* ⚙️ CAMBIE AQUÍ el correo de su equipo: */
-      var EMAIL_TO = "info@laporcada.com";
+      var EMAIL_TO = "info@propfastinvest.com";
 
       var STORE_KEY  = "lp_chat_messages_v1";
       var BADGE_KEY  = "lp_chat_badge_v1";
@@ -2542,63 +2568,63 @@
 
       var ui = {
         es: {
-          name: "Concierge · La Porcada",
+          name: "Mateo · Concierge La Porcada",
           status: "Equipo activo · respondemos en menos de 24 h",
           placeholder: "Escriba su duda aquí...",
           foot: "Sus mensajes quedan guardados en este dispositivo. Un asesor le responderá personalmente más tarde.",
-          greeting: "¡Bienvenido a La Porcada! Soy su asistente virtual. Escriba su duda (precios, Villas Legacy, membresías, visitas, asesoría legal...) y nuestro equipo le responderá personalmente en breve.",
+          greeting: "¡Bienvenido a La Porcada! Soy Mateo, su asistente virtual. Escriba su duda (precios, Villas Legacy, membresías, visitas, asesoría legal...) y nuestro equipo le responderá personalmente en breve.",
           ackDefault: "Gracias por su mensaje. Lo he registrado con la referencia {ref}; un asesor del equipo le responderá personalmente muy pronto. Mientras tanto, puede ampliar información en la app o en Private Desk.",
           ackPrice: "Sobre precios: los importes definitivos se comparten de forma privada según el vehículo elegido (Villa Legacy, Membresía Executive o bono). Puede ver escenarios orientativos en la pestaña Simulador y solicitar cifras oficiales desde Private Desk. He registrado su consulta ({ref}) y un asesor le escribirá con los detalles.",
           ackVilla: "Las 50 Villas Legacy se estructuran mediante fideicomiso en Panamá (Ley 1 de 1984) para máxima privacidad y continuidad generacional. Encontrará el detalle en Membresías y en Marco Jurídico. Su consulta ha quedado registrada ({ref}) y el equipo le ampliará la información.",
           ackMembership: "Las Membresías Executive tienen un cupo de hasta 5,000 plazas y dan acceso regulado a amenidades, marinas y servicios del resort. Consulte la pestaña Membresías. Su consulta ha quedado registrada ({ref}).",
           ackVisit: "Las visitas privadas a Chiriquí se coordinan de forma personalizada. Puede registrar su interés de «Visita Privada a Chiriquí» en Private Desk con sus datos, o indicarme aquí su disponibilidad ({ref}) y el equipo le propondrá fechas.",
           ackLegal: "El marco jurídico se apoya en el fideicomiso panameño (Ley 1 de 1984), las sociedades anónimas (Ley 32 de 1927) y, cuando procede, fundaciones de interés privado (Ley 25 de 1995). La pestaña Marco Jurídico resume el detalle; para documentación formal, solicítela en Private Desk ({ref}).",
-          ackHello: "¡Es un honor saludarle! Estoy aquí para registrar sus dudas y coordinar la respuesta del equipo. ¿En qué puedo ayudarle?",
+          ackHello: "¡Hola! Soy Mateo y es un honor saludarle. Estoy aquí para registrar sus dudas y coordinar la respuesta del equipo. ¿En qué puedo ayudarle?",
           ackThanks: "Es un honor atenderle. Quedo a su disposición; no dude en escribir cualquier otra duda ({ref}).",
           exportTitle: "Conversación · App Ecoresort La Porcada",
           exportDate: "Fecha de exportación",
           roleUser: "Cliente",
-          roleBot: "Asistente",
+          roleBot: "Mateo",
           mailSubject: "Consulta desde la app La Porcada"
         },
         en: {
-          name: "Concierge · La Porcada",
+          name: "Mateo · Concierge La Porcada",
           status: "Team active · we reply within 24 h",
           placeholder: "Type your question here...",
           foot: "Your messages are stored on this device. An advisor will reply personally later.",
-          greeting: "Welcome to La Porcada! I am your virtual assistant. Type your question (prices, Legacy Villas, memberships, visits, legal advice...) and our team will reply personally shortly.",
+          greeting: "Welcome to La Porcada! I am Mateo, your virtual assistant. Type your question (prices, Legacy Villas, memberships, visits, legal advice...) and our team will reply personally shortly.",
           ackDefault: "Thank you for your message. I have logged it under reference {ref}; an advisor will reply personally very soon. In the meantime, you can explore the app or the Private Desk.",
           ackPrice: "Regarding prices: final amounts are shared privately according to the chosen vehicle (Legacy Villa, Executive Membership or bond). You can see indicative scenarios in the Simulator and request official figures via Private Desk. Your inquiry is logged ({ref}) and an advisor will send you the details.",
           ackVilla: "The 50 Legacy Villas are structured through a Panamanian trust (Law 1 of 1984) for maximum privacy and generational continuity. Details in Memberships and Legal Framework. Your inquiry is logged ({ref}) and the team will expand on it.",
           ackMembership: "Executive Memberships have a quota of up to 5,000 and grant regulated access to amenities, marinas and resort services. See the Memberships tab. Your inquiry is logged ({ref}).",
           ackVisit: "Private visits to Chiriquí are coordinated personally. You can register your interest in 'Private Visit to Chiriquí' at Private Desk with your details, or tell me your availability here ({ref}) and the team will propose dates.",
           ackLegal: "The legal framework relies on the Panamanian trust (Law 1 of 1984), corporations (Law 32 of 1927) and, where applicable, private interest foundations (Law 25 of 1995). The Legal Framework tab summarizes it; request formal documentation via Private Desk ({ref}).",
-          ackHello: "It is an honor to greet you! I am here to log your questions and coordinate the team's reply. How may I help you?",
+          ackHello: "Hello! I am Mateo, and it is an honor to greet you. I am here to log your questions and coordinate the team's reply. How may I help you?",
           ackThanks: "The honor is ours. I remain at your disposal; feel free to send any further question ({ref}).",
           exportTitle: "Conversation · La Porcada Ecoresort App",
           exportDate: "Export date",
           roleUser: "Client",
-          roleBot: "Assistant",
+          roleBot: "Mateo",
           mailSubject: "Inquiry from La Porcada app"
         },
         ru: {
-          name: "Консьерж · La Porcada",
+          name: "Матео · Консьерж La Porcada",
           status: "Команда активна · ответ в течение 24 ч",
           placeholder: "Напишите ваш вопрос...",
           foot: "Сообщения сохраняются на этом устройстве. Советник ответит вам лично позже.",
-          greeting: "Добро пожаловать в La Porcada! Я ваш виртуальный ассистент. Напишите ваш вопрос (цены, виллы Legacy, членство, визиты, юридические консультации...) — и наша команда ответит вам лично в ближайшее время.",
+          greeting: "Добро пожаловать в La Porcada! Меня зовут Матео, я ваш виртуальный ассистент. Напишите ваш вопрос (цены, виллы Legacy, членство, визиты, юридические консультации...) — и наша команда ответит вам лично в ближайшее время.",
           ackDefault: "Спасибо за ваше сообщение. Я зарегистрировал его под номером {ref}; советник команды ответит вам лично в ближайшее время. А пока вы можете изучить приложение или раздел Private Desk.",
           ackPrice: "О ценах: окончательные суммы сообщаются приватно в зависимости от выбранного инструмента (вилла Legacy, членство Executive или бонус). Ориентировочные сценарии — во вкладке «Симулятор»; официальные цифры можно запросить в Private Desk. Ваш запрос зарегистрирован ({ref}), советник направит детали.",
           ackVilla: "50 вилл Legacy оформлены через панамский траст (Закон № 1 от 1984 года) для максимальной приватности и преемственности поколений. Подробности — в разделах «Членство» и «Правовая база». Ваш запрос зарегистрирован ({ref}), команда дополнит информацию.",
           ackMembership: "Членства Executive имеют квоту до 5 000 мест и дают регулируемый доступ к удобствам, маринам и сервисам курорта. См. вкладку «Членство». Ваш запрос зарегистрирован ({ref}).",
           ackVisit: "Частные визиты в Чирики организуются персонально. Вы можете зарегистрировать интерес «Visita Privada a Chiriquí» в Private Desk с вашими данными или указать мне здесь вашу доступность ({ref}) — команда предложит даты.",
           ackLegal: "Правовая база опирается на панамский траст (Закон № 1 от 1984), акционерные общества (Закон 32 от 1927) и, при необходимости, частные фонды (Закон 25 от 1995). Вкладка «Правовая база» содержит обзор; формальную документацию можно запросить в Private Desk ({ref}).",
-          ackHello: "Рады приветствовать вас! Я здесь, чтобы регистрировать ваши вопросы и координировать ответ команды. Чем я могу помочь?",
+          ackHello: "Здравствуйте! Меня зовут Матео, и я рад приветствовать вас. Я здесь, чтобы регистрировать ваши вопросы и координировать ответ команды. Чем я могу помочь?",
           ackThanks: "Нам приятно помочь вам. Я к вашим услугам — пишите по любому вопросу ({ref}).",
           exportTitle: "Беседа · Приложение La Porcada",
           exportDate: "Дата экспорта",
           roleUser: "Клиент",
-          roleBot: "Ассистент",
+          roleBot: "Матео",
           mailSubject: "Запрос из приложения La Porcada"
         }
       };
